@@ -1,0 +1,11 @@
+01_raw_subs/
+02_batches/
+_tmp_audio/
+*.zip
+*.info.json
+*.srt
+*.vtt
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
